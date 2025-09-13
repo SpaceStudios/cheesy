@@ -14,5 +14,5 @@ public class Camera {
     public void getLatestMeasurement(VisionMeasurement measurement) {}
     public void setRobotRotationMeasured(Rotation2d rotation) {}
     public void setRobotPose(Pose2d pose) {}
-    public int[] getSeenTagIDs() {return new int[]{0};};
+    public int[] getSeenTagIDs() {return new int[]{};};
 }
