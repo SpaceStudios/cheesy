@@ -15,6 +15,7 @@ package cheesy.lib.subsystems.vision;
 
 import static cheesy.lib.subsystems.vision.VisionConstants.*;
 
+import cheesy.lib.subsystems.vision.VisionIO.PoseObservationType;
 import edu.wpi.first.apriltag.AprilTagFieldLayout;
 import edu.wpi.first.math.Matrix;
 import edu.wpi.first.math.VecBuilder;
@@ -26,7 +27,6 @@ import edu.wpi.first.math.numbers.N3;
 import edu.wpi.first.wpilibj.Alert;
 import edu.wpi.first.wpilibj.Alert.AlertType;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
-import cheesy.lib.subsystems.vision.VisionIO.PoseObservationType;
 import java.util.LinkedList;
 import java.util.List;
 import org.littletonrobotics.junction.Logger;
@@ -38,7 +38,7 @@ public class Vision extends SubsystemBase {
   private final Alert[] disconnectedAlerts;
   private final AprilTagFieldLayout aprilTagLayout;
 
-  public Vision(VisionConsumer consumer, AprilTagFieldLayout layout,  VisionIO... io) {
+  public Vision(VisionConsumer consumer, AprilTagFieldLayout layout, VisionIO... io) {
     this.consumer = consumer;
     this.io = io;
     this.aprilTagLayout = layout;

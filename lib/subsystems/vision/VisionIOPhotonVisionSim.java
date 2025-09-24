@@ -35,7 +35,10 @@ public class VisionIOPhotonVisionSim extends VisionIOPhotonVision {
    * @param poseSupplier Supplier for the robot pose to use in simulation.
    */
   public VisionIOPhotonVisionSim(
-      String name, Transform3d robotToCamera, Supplier<Pose2d> poseSupplier, AprilTagFieldLayout layout) {
+      String name,
+      Transform3d robotToCamera,
+      Supplier<Pose2d> poseSupplier,
+      AprilTagFieldLayout layout) {
     super(name, robotToCamera, layout);
     this.poseSupplier = poseSupplier;
 

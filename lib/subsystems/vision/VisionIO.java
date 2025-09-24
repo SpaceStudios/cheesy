@@ -23,7 +23,7 @@ public interface VisionIO {
     SingleTag,
     MegaTag
   }
-  
+
   @AutoLog
   public static class VisionIOInputs {
     public boolean connected = false;
